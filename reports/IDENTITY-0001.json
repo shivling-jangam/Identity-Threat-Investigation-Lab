@@ -1,0 +1,88 @@
+{
+    "case": {
+        "user": "finance.user@corp.example",
+        "source_ip": "198.51.100.25",
+        "severity": "HIGH",
+        "alert_count": 2,
+        "rule_ids": [
+            "ID-001",
+            "ID-002"
+        ],
+        "evidence_event_ids": [
+            "ID-1002",
+            "ID-1003",
+            "ID-1004"
+        ],
+        "first_alert_at": "2026-12-20T08:15:00+00:00",
+        "last_alert_at": "2026-12-20T08:15:00+00:00",
+        "status": "OPEN",
+        "case_id": "IDENTITY-0001"
+    },
+    "generated_at": "2026-12-20T06:01:50.514146+00:00",
+    "investigation_assessment": "Suspicious activity requiring investigation. The synthetic evidence does not establish compromise.",
+    "mitre_attack": [
+        {
+            "technique_id": "T1110",
+            "technique_name": "Brute Force",
+            "tactic": "Credential Access",
+            "confidence": "LOW",
+            "rationale": "Multiple failed sign-ins are consistent with password guessing, but do not independently prove brute-force activity."
+        },
+        {
+            "technique_id": "T1078",
+            "technique_name": "Valid Accounts",
+            "tactic": "Initial Access",
+            "confidence": "LOW",
+            "rationale": "A successful sign-in after repeated failures may indicate valid-account abuse. Further investigation is required."
+        }
+    ],
+    "recommendations": [
+        "Review authentication and administrative audit evidence.",
+        "Verify the activity with the account owner.",
+        "Check for additional suspicious account activity.",
+        "Escalate if compromise indicators are confirmed."
+    ],
+    "evidence": [
+        {
+            "event_id": "ID-1002",
+            "timestamp": "2026-12-20T08:15:00Z",
+            "source": "ENTRA_ID",
+            "event_type": "USER_SIGN_IN",
+            "user": "finance.user@corp.example",
+            "source_ip": "198.51.100.25",
+            "location": "Unknown",
+            "status": "FAILURE",
+            "risk_level": "LOW",
+            "details": "Invalid password",
+            "simulation": true
+        },
+        {
+            "event_id": "ID-1003",
+            "timestamp": "2026-12-20T08:15:30Z",
+            "source": "ENTRA_ID",
+            "event_type": "USER_SIGN_IN",
+            "user": "finance.user@corp.example",
+            "source_ip": "198.51.100.25",
+            "location": "Unknown",
+            "status": "FAILURE",
+            "risk_level": "LOW",
+            "details": "Invalid password",
+            "simulation": true
+        },
+        {
+            "event_id": "ID-1004",
+            "timestamp": "2026-12-20T08:16:00Z",
+            "source": "ENTRA_ID",
+            "event_type": "USER_SIGN_IN",
+            "user": "finance.user@corp.example",
+            "source_ip": "198.51.100.25",
+            "location": "Unknown",
+            "status": "SUCCESS",
+            "risk_level": "MEDIUM",
+            "details": "Successful sign-in after failed attempts",
+            "simulation": true
+        }
+    ],
+    "data_classification": "SYNTHETIC_LAB_DATA",
+    "disclaimer": "This report uses simulated identity events. It is not evidence of a real security incident."
+}

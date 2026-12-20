@@ -1,0 +1,52 @@
+{
+    "case": {
+        "user": "admin@corp.example",
+        "source_ip": "203.0.113.40",
+        "severity": "HIGH",
+        "alert_count": 1,
+        "rule_ids": [
+            "ID-004"
+        ],
+        "evidence_event_ids": [
+            "ID-1007"
+        ],
+        "first_alert_at": "2026-12-20T08:30:00+00:00",
+        "last_alert_at": "2026-12-20T08:30:00+00:00",
+        "status": "OPEN",
+        "case_id": "IDENTITY-0003"
+    },
+    "generated_at": "2026-12-20T06:01:50.515522+00:00",
+    "investigation_assessment": "Suspicious activity requiring investigation. The synthetic evidence does not establish compromise.",
+    "mitre_attack": [
+        {
+            "technique_id": "UNMAPPED",
+            "technique_name": "Requires investigation",
+            "tactic": "Unclassified",
+            "confidence": "NONE",
+            "rationale": "Available evidence is insufficient for a reliable MITRE ATT&CK technique mapping."
+        }
+    ],
+    "recommendations": [
+        "Review authentication and administrative audit evidence.",
+        "Verify the activity with the account owner.",
+        "Check for additional suspicious account activity.",
+        "Escalate if compromise indicators are confirmed."
+    ],
+    "evidence": [
+        {
+            "event_id": "ID-1007",
+            "timestamp": "2026-12-20T08:30:00Z",
+            "source": "MICROSOFT_365",
+            "event_type": "ADMIN_ACTIVITY",
+            "user": "admin@corp.example",
+            "source_ip": "203.0.113.40",
+            "location": "Unknown",
+            "status": "SUCCESS",
+            "risk_level": "MEDIUM",
+            "details": "Administrative configuration change",
+            "simulation": true
+        }
+    ],
+    "data_classification": "SYNTHETIC_LAB_DATA",
+    "disclaimer": "This report uses simulated identity events. It is not evidence of a real security incident."
+}

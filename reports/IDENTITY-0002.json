@@ -1,0 +1,52 @@
+{
+    "case": {
+        "user": "temp.admin",
+        "source_ip": "192.0.2.50",
+        "severity": "CRITICAL",
+        "alert_count": 1,
+        "rule_ids": [
+            "ID-003"
+        ],
+        "evidence_event_ids": [
+            "ID-1006"
+        ],
+        "first_alert_at": "2026-12-20T08:25:00+00:00",
+        "last_alert_at": "2026-12-20T08:25:00+00:00",
+        "status": "OPEN",
+        "case_id": "IDENTITY-0002"
+    },
+    "generated_at": "2026-12-20T06:01:50.515382+00:00",
+    "investigation_assessment": "Suspicious activity requiring investigation. The synthetic evidence does not establish compromise.",
+    "mitre_attack": [
+        {
+            "technique_id": "T1098",
+            "technique_name": "Account Manipulation",
+            "tactic": "Persistence",
+            "confidence": "MEDIUM",
+            "rationale": "The event records a user being added to a privileged group. Confirm the account, authorization, and audit context."
+        }
+    ],
+    "recommendations": [
+        "Immediately validate whether the privilege change was authorized.",
+        "Review the account creator and administrator activity.",
+        "Escalate to the senior SOC analyst.",
+        "If unauthorized, follow the approved account containment procedure."
+    ],
+    "evidence": [
+        {
+            "event_id": "ID-1006",
+            "timestamp": "2026-12-20T08:25:00Z",
+            "source": "ACTIVE_DIRECTORY",
+            "event_type": "PRIVILEGED_GROUP_CHANGE",
+            "user": "temp.admin",
+            "source_ip": "192.0.2.50",
+            "location": "Internal Network",
+            "status": "SUCCESS",
+            "risk_level": "HIGH",
+            "details": "Account added to Domain Admins group",
+            "simulation": true
+        }
+    ],
+    "data_classification": "SYNTHETIC_LAB_DATA",
+    "disclaimer": "This report uses simulated identity events. It is not evidence of a real security incident."
+}

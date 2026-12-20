@@ -1,0 +1,93 @@
+[
+  {
+    "event_id": "ID-1001",
+    "timestamp": "2026-12-20T08:10:00Z",
+    "source": "ENTRA_ID",
+    "event_type": "USER_SIGN_IN",
+    "user": "alex.johnson@corp.example",
+    "source_ip": "192.0.2.10",
+    "location": "Pune, India",
+    "status": "SUCCESS",
+    "risk_level": "NONE",
+    "details": "Normal employee sign-in",
+    "simulation": true
+  },
+  {
+    "event_id": "ID-1002",
+    "timestamp": "2026-12-20T08:15:00Z",
+    "source": "ENTRA_ID",
+    "event_type": "USER_SIGN_IN",
+    "user": "finance.user@corp.example",
+    "source_ip": "198.51.100.25",
+    "location": "Unknown",
+    "status": "FAILURE",
+    "risk_level": "LOW",
+    "details": "Invalid password",
+    "simulation": true
+  },
+  {
+    "event_id": "ID-1003",
+    "timestamp": "2026-12-20T08:15:30Z",
+    "source": "ENTRA_ID",
+    "event_type": "USER_SIGN_IN",
+    "user": "finance.user@corp.example",
+    "source_ip": "198.51.100.25",
+    "location": "Unknown",
+    "status": "FAILURE",
+    "risk_level": "LOW",
+    "details": "Invalid password",
+    "simulation": true
+  },
+  {
+    "event_id": "ID-1004",
+    "timestamp": "2026-12-20T08:16:00Z",
+    "source": "ENTRA_ID",
+    "event_type": "USER_SIGN_IN",
+    "user": "finance.user@corp.example",
+    "source_ip": "198.51.100.25",
+    "location": "Unknown",
+    "status": "SUCCESS",
+    "risk_level": "MEDIUM",
+    "details": "Successful sign-in after failed attempts",
+    "simulation": true
+  },
+  {
+    "event_id": "ID-1005",
+    "timestamp": "2026-12-20T08:20:00Z",
+    "source": "ACTIVE_DIRECTORY",
+    "event_type": "USER_CREATED",
+    "user": "temp.admin",
+    "source_ip": "192.0.2.50",
+    "location": "Internal Network",
+    "status": "SUCCESS",
+    "risk_level": "MEDIUM",
+    "details": "New domain user account created",
+    "simulation": true
+  },
+  {
+    "event_id": "ID-1006",
+    "timestamp": "2026-12-20T08:25:00Z",
+    "source": "ACTIVE_DIRECTORY",
+    "event_type": "PRIVILEGED_GROUP_CHANGE",
+    "user": "temp.admin",
+    "source_ip": "192.0.2.50",
+    "location": "Internal Network",
+    "status": "SUCCESS",
+    "risk_level": "HIGH",
+    "details": "Account added to Domain Admins group",
+    "simulation": true
+  },
+  {
+    "event_id": "ID-1007",
+    "timestamp": "2026-12-20T08:30:00Z",
+    "source": "MICROSOFT_365",
+    "event_type": "ADMIN_ACTIVITY",
+    "user": "admin@corp.example",
+    "source_ip": "203.0.113.40",
+    "location": "Unknown",
+    "status": "SUCCESS",
+    "risk_level": "MEDIUM",
+    "details": "Administrative configuration change",
+    "simulation": true
+  }
+]
