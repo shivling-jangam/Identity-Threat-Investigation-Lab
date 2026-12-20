@@ -118,3 +118,30 @@ Identity-Threat-Investigation-Lab/
 ├── docs/
 ├── pyproject.toml
 └── README.md
+
+## Screenshots & Evidence
+
+### Investigation Case Correlation
+
+Three identity investigation cases grouped by user, source IP, severity, and detection findings.
+
+![Case Correlation](docs/screenshots/05-case-correlation.png)
+
+### Generated Investigation Reports
+
+Verification of all three generated investigation reports, including detection rules and MITRE ATT&CK mappings.
+
+![All Investigation Reports](docs/screenshots/07-all-investigation-reports.png)
+
+### Critical Identity Investigation
+
+A critical privileged-group membership change investigation involving the synthetic account `temp.admin`.
+
+![Critical Case Report](docs/screenshots/08-critical-case-report.png)
+
+### Automated Testing
+
+The complete project test suite with 30 passing automated tests.
+
+![Automated Test Results](docs/screenshots/12-full-test-suite.png)
+
