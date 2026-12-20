@@ -145,3 +145,29 @@ The complete project test suite with 30 passing automated tests.
 
 ![Automated Test Results](docs/screenshots/12-full-test-suite.png)
 
+
+## Interactive SOC Investigation Dashboard
+
+Streamlit dashboard for investigating synthetic identity events.
+
+### Features
+- Security overview and event metrics
+- Detection alerts and severity filtering
+- Investigation case review
+- MITRE ATT&CK mapping
+- JSON report viewer and downloads
+
+### Run Locally
+
+    git clone https://github.com/shivling-jangam/Identity-Threat-Investigation-Lab.git
+    cd Identity-Threat-Investigation-Lab
+    python3 -m venv .venv
+    source .venv/bin/activate
+    pip install -r requirements.txt
+    streamlit run app.py
+
+### Deployment
+**Live Dashboard:** https://identity-threat-investigation-lab-3msgrjp6ayzbyoo2aajp3o.streamlit.app
+
+### Data and Security Notice
+All events are synthetic training data. No live Microsoft tenant is connected.
