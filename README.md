@@ -171,3 +171,12 @@ Streamlit dashboard for investigating synthetic identity events.
 
 ### Data and Security Notice
 All events are synthetic training data. No live Microsoft tenant is connected.
+
+
+## Author
+
+**Shivling Jangam**  
+B.Tech AI & ML Student | Aspiring SOC Analyst
+
+- GitHub: [shivling-jangam](https://github.com/shivling-jangam)
+- LinkedIn: [Shivling Jangam](https://www.linkedin.com/in/shivling-jangam-55a37a415/)
